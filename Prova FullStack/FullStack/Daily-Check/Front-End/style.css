@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #28cd57;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #1f1f1f;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.navbar a {
+    color: #ccc;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: white;
+}
+
+.caixa-maior {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    width: 90%;
+    max-width: 900px;
+    margin-top: 100px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.caixa-maior h2 {
+    margin-bottom: 15px;
+}
+
+
+.input-cidade {
+    border: 1px solid #ccc;
+    padding: 12px;
+    border-radius: 10px;
+    width: 100%;
+    margin-bottom: 10px;
+    outline: none;
+}
+
+.input-cidade:focus {
+    border-color: #1f1f1f;
+}
+
+.botao-buscar {
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    background: #1f1f1f;
+    color: white;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.botao-buscar:hover {
+    background: #333;
+}
+
+#lista-tarefas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card-tarefa {
+    background: #fff;
+    border-radius: 12px;
+    padding: 10px;
+    transition: 0.3s;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card-tarefa:hover {
+    transform: translateY(-5px);
+}
+
+.card-tarefa img {
+    width: 100%;
+    border-radius: 10px;
+    height: 100px;
+    object-fit: cover;
+}
+
+
+.card-tarefa h4 {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.card-tarefa p {
+    font-size: 12px;
+    color: #555;
+}
+
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+@media (max-width: 600px) {
+    .caixa-maior {
+        width: 95%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

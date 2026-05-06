@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Check - Temperatura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="temperatura.html">Temperatura</a>
+        <a href="tarefas.html">Tarefas</a>
+    </nav>
+
+    <main class="caixa-maior">
+
+        <h2>Consultar Clima</h2>
+
+        <input class="input-cidade" placeholder="Digite a cidade">
+        <button class="botao-buscar" onclick="cliqueNoBotao()">Buscar</button>
+
+        <div class="caixa-media">
+
+            <h2 class="cidade">Tempo em...</h2>
+
+            <p class="temp">-- °C</p>
+
+            <img class="img-previsao" src="" alt="Ícone do clima">
+
+            <p class="texto-previsao">--</p>
+
+            <p class="umidade">Umidade: --</p>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

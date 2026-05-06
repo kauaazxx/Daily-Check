@@ -1,0 +1,53 @@
+<!DOCTYPE html> 
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Check - Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="temperatura.html">Temperatura</a>
+        <a href="tarefas.html">Tarefas</a>
+    </nav>
+    <main class="caixa-maior">
+        <h2>Minhas Tarefas</h2>
+
+        <button class="botao-buscar" onclick="abrirModal()">
+            + Nova Tarefa
+        </button>
+
+        <div id="lista-tarefas"></div>
+    </main>
+
+    <div id="modal-tarefa" class="modal">
+        <div class="modal-content">
+
+            <h3>Nova Tarefa</h3>
+
+            <input class="input-cidade" id="nome" placeholder="Nome da tarefa">
+            <input class="input-cidade" id="dataComeco" type="date">
+            <input class="input-cidade" id="dataTermino" type="date">
+            <input class="input-cidade" id="descricao" placeholder="Descrição">
+            <input class="input-cidade" id="imagem" placeholder="URL da imagem">
+
+            <button class="botao-buscar" onclick="salvarTarefa()">Salvar</button>
+            <button class="botao-buscar" onclick="fecharModal()">Cancelar</button>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+        carregarCards();
+    </script>
+
+</body>
+
+</html>

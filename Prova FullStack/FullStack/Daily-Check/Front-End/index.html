@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Check - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h1 class="logo">Daily Check</h1>
+
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="temperatura.html">Temperatura</a>
+            <a href="tarefas.html">Tarefas</a>
+        </div>
+    </nav>
+
+    <!-- CONTEÚDO -->
+    <main class="container-principal">
+
+        <h2 class="titulo">Suas Tarefas</h2>
+
+        <div id="lista-tarefas" class="grid-tarefas"></div>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        carregarCards();
+    </script>
+
+</body>
+
+</html>
